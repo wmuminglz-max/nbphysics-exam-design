@@ -1,0 +1,9 @@
+# 教材和 PDF 读取、生成 Word、绘图、数值积分
+PyMuPDF
+python-docx
+lxml
+numpy
+scipy
+matplotlib
+Pillow
+fonttools

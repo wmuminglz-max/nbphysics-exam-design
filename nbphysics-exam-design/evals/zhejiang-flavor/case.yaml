@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: zhejiang-flavor
+expected_outcome: |
+  一道 12 分大题，篇幅、小问数、首问与末问的形态落在近四套浙江真卷的范围内；立体装置图由 solid 生成并参与推理；
+  课外关系写进题面；题材和推理与四套真卷不同；经过 zjcheck、itemcheck 和两法复算。

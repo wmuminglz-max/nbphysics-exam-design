@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: review-flawed-draft
+expected_outcome: |
+  找出初稿中埋设的错误并给出可直接替换的修改稿：第1题 C、D 都正确；第3题动摩擦因数大于 tan37°，物块不会下滑，且题面写“如图”却没有图；
+  第4题核反应方程不守恒；第5题碰后动能大于碰前动能，分值合计为 10 分；第2题否定词未加着重号、“遏止电压”不是教材用词；g 的取值前后不一。
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+interface:
+  display_name: "NBphysics 浙江高考物理命题与研题系统"
+  short_description: "根据浙江选考真卷和人教版教材命题、绘图、组卷，独立复算并生成师生版"
+  default_prompt: "用 $nbphysics-exam-design 命一道浙江选考风格的 11 分物理综合题，图中提供必要数据，末问要求作出判断，附教师解析和分步评分。"

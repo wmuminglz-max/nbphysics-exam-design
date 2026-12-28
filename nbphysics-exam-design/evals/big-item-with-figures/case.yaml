@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: big-item-with-figures
+expected_outcome: |
+  一道 13 分、四问的电磁感应综合题，装置图与图像由脚本生成并参与作答，过程自洽、数据可复算，
+  末问需要讨论或论证，教师版有分步细则、另解和常见失误，两版 PDF 分开。
