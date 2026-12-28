@@ -7,3 +7,5 @@ scipy
 matplotlib
 Pillow
 fonttools
+# 读取考后逐题得分表（Excel）
+openpyxl

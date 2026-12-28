@@ -42,7 +42,11 @@ def main():
                 require(("评分细则" in xml) == (edition == "teacher"), f"{f.name} 师生内容混用")
                 require(xml.count("<w:drawing>") == (1 if n == 14 else 2), f"{f.name} 图片数量不符")
             require(f.with_suffix(".pdf").read_bytes().startswith(b"%PDF"), "PDF 缺失")
+    filenames = [NAME + ".zip", NAME + ".skill", "SHA256SUMS.txt", "version.json"]
+    shipped = {f: (DIST / f).read_bytes() for f in filenames if (DIST / f).is_file()}
     build()
+    for f, data in shipped.items():
+        require((DIST / f).read_bytes() == data, f"原 dist/{f} 与重新构建的文件不同，请复核后再发布")
     require((DIST / "SHA256SUMS.txt").read_bytes() == (ROOT / "docs" / "SHA256SUMS.txt").read_bytes(),
             "本地源码构建出的附件与发布清单不一致")
     with ZipFile(DIST / (NAME + ".zip")) as z:

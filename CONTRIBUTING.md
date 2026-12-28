@@ -22,6 +22,12 @@
 
 ## 双仓发布
 
-1. 从同一份冻结源码生成安装包。双方核对版本标签、附件文件名、SHA-256 和约定时间。保留既有项目及版本。
+1. 更新 VERSION，运行 `python -B tools/package.py`。将生成的四份 dist 文件和已核对的 docs/SHA256SUMS.txt 随源码一起提交。安装包名保持不变。双方核对版本标签、附件文件名、SHA-256 和约定时间。保留既有项目及版本。
 2. 在两个仓库分别保存 [GitHub Release 草稿](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)。候选版标记为 Pre-release。发布说明见[发布稿](docs/RELEASE.md)。
 3. 同一时刻各自在自己的仓库发布。核对下载得到的安装附件，GitHub 自动生成的仓库源码可以不同。若附件有误，记录受影响版本和勘误，另发修订版。
+
+## 国内常用下载地址
+
+[常用 ZIP](https://cdn.jsdmirror.com/gh/wmuminglz-max/nbphysics-exam-design@main/dist/nbphysics-exam-design.zip) 与 [版本信息](https://cdn.jsdmirror.com/gh/wmuminglz-max/nbphysics-exam-design@main/dist/version.json) 读取 main 分支的 dist。打包脚本会一并更新 ZIP、.skill、校验值和版本文件。把这些产物合并到 main 后，[JSDMirror](https://github.com/jsdmirror/www.jsdmirror.com) 在缓存刷新后会从同一地址提供新包。维护者无需为常用链接更换网址。**单独修改 GitHub Release 附件不会改动 main。**
+
+定版时将 README 和发布稿中的固定版本链接换为新标签，核对两个仓库的附件、main 的 ZIP 和固定版三个来源的 SHA-256。若镜像仍是上一版，先使用 GitHub 当次附件。为避免草稿提前出现在常用地址，待发布的新版本先放分支，定时合入 main。

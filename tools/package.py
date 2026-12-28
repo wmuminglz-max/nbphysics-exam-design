@@ -1,6 +1,7 @@
 """从发布清单构建字节一致的技能包。只读取清单中的文件，不访问网络。"""
 import hashlib
 import io
+import json
 from pathlib import Path
 import shutil
 from zipfile import ZipFile, ZipInfo, ZIP_STORED
@@ -34,7 +35,10 @@ def build():
     digest = hashlib.sha256(data.getvalue()).hexdigest()
     checks = "".join(f"{digest}  {NAME}.{ext}\n" for ext in ["zip", "skill"])
     (DIST / "SHA256SUMS.txt").write_bytes(checks.encode("ascii"))
-    print("nbphysics-v" + (ROOT / "VERSION").read_text().strip(), len(files), "files")
+    version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+    metadata = {"name": NAME, "version": version, "sha256": digest}
+    (DIST / "version.json").write_bytes((json.dumps(metadata, separators=(",", ":")) + "\n").encode("utf-8"))
+    print("nbphysics-v" + version, len(files), "files")
     print(checks, end="")
 
 

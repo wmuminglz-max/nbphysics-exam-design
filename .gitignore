@@ -2,5 +2,9 @@
 __pycache__/
 *.py[cod]
 .venv/
-dist/
+/dist/*
+!/dist/nbphysics-exam-design.zip
+!/dist/nbphysics-exam-design.skill
+!/dist/SHA256SUMS.txt
+!/dist/version.json
 ~$*

@@ -2,7 +2,7 @@
 
 ## 安装技能
 
-1. 从 [NBphysics](https://github.com/wmuminglz-max/nbphysics-exam-design/releases) 或 [zhejiang-physics](https://github.com/YWqi07/zhejiang-physics/releases) 选择标签以 `nbphysics-` 开头的联合版本。下载附件中的 `nbphysics-exam-design.zip`。按对应版本附带的 SHA256SUMS.txt 核对完整性。
+1. 直接下载[国内常用 ZIP](https://cdn.jsdmirror.com/gh/wmuminglz-max/nbphysics-exam-design@main/dist/nbphysics-exam-design.zip)，或从 [NBphysics](https://github.com/wmuminglz-max/nbphysics-exam-design/releases) 或 [zhejiang-physics](https://github.com/YWqi07/zhejiang-physics/releases) 选择标签以 `nbphysics-` 开头的联合版本。下载附件中的 `nbphysics-exam-design.zip`。按对应版本附带的 SHA256SUMS.txt 核对完整性。
 2. 解压后确认直接看到 `nbphysics-exam-design/SKILL.md`。将这个文件夹放入宿主的 skills 目录。例如在 [Codex 的用户技能目录](https://learn.chatgpt.com/docs/build-skills)中可放入 `~/.agents/skills/`。已有同名技能请先移出备份，避免新旧脚本混用。能直接导入 `.skill` 的宿主可跳过解压。
 3. 新建会话，输入“用 $nbphysics-exam-design 对比近四套浙江选考第 16 题，先列出学生需要做出的判断，暂不出题”。检查它是否把题位与知识模块分开。
 
